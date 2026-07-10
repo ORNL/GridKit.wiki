@@ -1,4 +1,4 @@
-# Introduction
+# Parameter Initialization and Time Scale Interoperability
 
 This guide is intended as an informal place to discuss, document, and share how to represent and transform power system models over varying time scales.
 
