@@ -1,4 +1,4 @@
-**[Home](https://github.com/ORNL/GridKit/wiki/GridKit-Knowledge-Base)**
+**[Home](https://github.com/ORNL/GridKit/wiki/)**
 
 **Modeling**
 
